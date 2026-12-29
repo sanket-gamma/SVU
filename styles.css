@@ -1,0 +1,8 @@
+{
+  "name": "sv-university-smart-campus-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev": "netlify dev", "build": "echo Static site ready"},
+  "dependencies": {"@supabase/supabase-js": "^2.49.1"},
+  "devDependencies": {"netlify-cli": "^18.0.0"}
+}

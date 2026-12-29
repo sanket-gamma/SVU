@@ -1,0 +1,6 @@
+// Replace these two values with your Supabase Project URL and anon/public key.
+// These are public browser values; NEVER put the service_role key here.
+window.SV_CONFIG = {
+  SUPABASE_URL: "https://mnfequuqdzqcjldnoikq.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_rN-E2XmAq4WtAyrq14EUGA_Wv5VsdTk"
+};

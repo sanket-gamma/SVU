@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b32"><title>SV University | Smart Campus</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header class="top"><a class="brand" href="#"><span class="crest">SV</span><span><b>SV UNIVERSITY</b><small>DHARWAD · SMART CAMPUS</small></span></a><div class="topright"><span id="connection" class="status">Checking server…</span><button id="logout" class="btn ghost hidden">Sign out</button></div></header>
+<main class="wrap">
+<section id="authView" class="auth card">
+ <div class="eyebrow">SMART CAMPUS MANAGEMENT SYSTEM</div><h1>One campus.<br><em>Smarter possibilities.</em></h1><p class="muted">A unified academic and campus workspace for students, faculty and administrators.</p>
+ <div class="tabs"><button class="tab selected" data-auth="login">Sign in</button><button class="tab" data-auth="register">Create account</button></div>
+ <form id="authForm"><label id="nameLabel" class="hidden">Full name<input id="name" autocomplete="name"></label><label>Email address<input id="email" type="email" required autocomplete="email" placeholder="you@example.com"></label><label>Password<input id="password" type="password" minlength="8" required autocomplete="current-password" placeholder="At least 8 characters"></label><label id="roleLabel" class="hidden">Account role<select id="authRole"><option>Student</option><option>Faculty</option></select></label><button class="btn full" id="authSubmit">Sign in securely</button><p id="authError" class="error" role="alert"></p></form>
+ <p class="micro">New accounts can register as Student or Faculty. Administrator accounts must be provisioned securely.</p>
+</section>
+<section id="appView" class="hidden">
+ <div class="welcome"><div><div class="eyebrow" id="roleEyebrow">CAMPUS WORKSPACE</div><h1 id="hello">Welcome</h1><p class="muted">SV University, Dharwad</p></div><div class="datechip">● <span id="today"></span></div></div>
+ <nav class="nav" id="nav"></nav><div id="page" class="page"></div>
+</section>
+</main>
+<footer>SV UNIVERSITY · DHARWAD <span>Emerald green · Gold · Ivory</span></footer>
+<script src="/config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/app.js"></script></body></html>
